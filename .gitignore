@@ -1,0 +1,8 @@
+__pycache__/
+runs/
+repro/
+brands/*.json
+!brands/_example_minimal.json
+.DS_Store
+.env
+!brands/_daily.example.json
